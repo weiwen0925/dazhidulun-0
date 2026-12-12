@@ -1282,4 +1282,327 @@ ACTION:DISPLAY
 DESCRIPTION:首播共讀：半小時後開始
 END:VALARM
 END:VEVENT
+BEGIN:VEVENT
+UID:yq-K-76-20270523@weiwen0925.github.io
+DTSTAMP:20261212T142413Z
+DTSTART:20270523T120000Z
+DTEND:20270523T123500Z
+SUMMARY:YouTube 首播共讀《瑜伽師地論》卷四第一集・三地
+ 五門與界的八相
+DESCRIPTION:時間：5/23（日）晚上八點（台北時間）YouTube 
+ 首播\nYouTube：https://youtu.be/Ie8mwpthQIE\n讀本：https://weiwen0
+ 925.github.io/yogacarabhumi-4/#chapter-1-2-1
+URL:https://youtu.be/Ie8mwpthQIE
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:首播共讀：半小時後開始
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:yq-K-77-20270526@weiwen0925.github.io
+DTSTAMP:20261212T142413Z
+DTSTART:20270526T120000Z
+DTEND:20270526T123100Z
+SUMMARY:YouTube 首播共讀《瑜伽師地論》卷四第二集・數建
+ 立與三界三地
+DESCRIPTION:時間：5/26（三）晚上八點（台北時間）YouTube 
+ 首播\nYouTube：https://youtu.be/W_46d5JagFE\n讀本：https://weiwen0
+ 925.github.io/yogacarabhumi-4/#chapter-1-2-3
+URL:https://youtu.be/W_46d5JagFE
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:首播共讀：半小時後開始
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:yq-K-78-20270528@weiwen0925.github.io
+DTSTAMP:20261212T142413Z
+DTSTART:20270528T120000Z
+DTEND:20270528T123000Z
+SUMMARY:YouTube 首播共讀《瑜伽師地論》卷四第三集・欲界
+ 三十六處
+DESCRIPTION:時間：5/28（五）晚上八點（台北時間）YouTube 
+ 首播\nYouTube：https://youtu.be/ePUNjcMEBSg\n讀本：https://weiwen0
+ 925.github.io/yogacarabhumi-4/#chapter-1-2-4
+URL:https://youtu.be/ePUNjcMEBSg
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:首播共讀：半小時後開始
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:yq-K-79-20270529@weiwen0925.github.io
+DTSTAMP:20261212T142413Z
+DTSTART:20270529T120000Z
+DTEND:20270529T122800Z
+SUMMARY:YouTube 首播共讀《瑜伽師地論》卷四第四集・色界
+ 十八處與淨宮
+DESCRIPTION:時間：5/29（六）晚上八點（台北時間）YouTube 
+ 首播\nYouTube：https://youtu.be/jxbcm_z8X84\n讀本：https://weiwen0
+ 925.github.io/yogacarabhumi-4/#chapter-1-2-5
+URL:https://youtu.be/jxbcm_z8X84
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:首播共讀：半小時後開始
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:yq-K-80-20270531@weiwen0925.github.io
+DTSTAMP:20261212T142413Z
+DTSTART:20270531T120000Z
+DTEND:20270531T122900Z
+SUMMARY:YouTube 首播共讀《瑜伽師地論》卷四第五集・有情
+ 的身量
+DESCRIPTION:時間：5/31（一）晚上八點（台北時間）YouTube 
+ 首播\nYouTube：https://youtu.be/hBsFa0bkPPE\n讀本：https://weiwen0
+ 925.github.io/yogacarabhumi-4/#chapter-1-2-6
+URL:https://youtu.be/hBsFa0bkPPE
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:首播共讀：半小時後開始
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:yq-K-81-20270604@weiwen0925.github.io
+DTSTAMP:20261212T142413Z
+DTSTART:20270604T120000Z
+DTEND:20270604T123700Z
+SUMMARY:YouTube 首播共讀《瑜伽師地論》卷四第六集・人天
+ 與那落迦的壽量
+DESCRIPTION:時間：6/4（五）晚上八點（台北時間）YouTube 
+ 首播\nYouTube：https://youtu.be/d3nyL6Vqy3c\n讀本：https://weiwen0
+ 925.github.io/yogacarabhumi-4/#chapter-1-2-7
+URL:https://youtu.be/d3nyL6Vqy3c
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:首播共讀：半小時後開始
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:yq-K-82-20270606@weiwen0925.github.io
+DTSTAMP:20261212T142413Z
+DTSTART:20270606T120000Z
+DTEND:20270606T122700Z
+SUMMARY:YouTube 首播共讀《瑜伽師地論》卷四第七集・色無
+ 色界壽量與中夭
+DESCRIPTION:時間：6/6（日）晚上八點（台北時間）YouTube 
+ 首播\nYouTube：https://youtu.be/cbbhO-KWDNU\n讀本：https://weiwen0
+ 925.github.io/yogacarabhumi-4/#chapter-1-2-9
+URL:https://youtu.be/cbbhO-KWDNU
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:首播共讀：半小時後開始
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:yq-L-83-20270607@weiwen0925.github.io
+DTSTAMP:20261212T142413Z
+DTSTART:20270607T120000Z
+DTEND:20270607T122500Z
+SUMMARY:YouTube 首播共讀《瑜伽師地論》卷四第八集・受用
+ 三種與五趣之苦
+DESCRIPTION:時間：6/7（一）晚上八點（台北時間）YouTube 
+ 首播\nYouTube：https://youtu.be/a7q_a1rt9mc\n讀本：https://weiwen0
+ 925.github.io/yogacarabhumi-4/#chapter-1-3-1
+URL:https://youtu.be/a7q_a1rt9mc
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:首播共讀：半小時後開始
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:yq-L-84-20270610@weiwen0925.github.io
+DTSTAMP:20261212T142413Z
+DTSTART:20270610T120000Z
+DTEND:20270610T122900Z
+SUMMARY:YouTube 首播共讀《瑜伽師地論》卷四第九集・等活
+ 黑繩眾合
+DESCRIPTION:時間：6/10（四）晚上八點（台北時間）YouTube 
+ 首播\nYouTube：https://youtu.be/pf2avpozpNo\n讀本：https://weiwen0
+ 925.github.io/yogacarabhumi-4/#chapter-1-3-2
+URL:https://youtu.be/pf2avpozpNo
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:首播共讀：半小時後開始
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:yq-L-85-20270612@weiwen0925.github.io
+DTSTAMP:20261212T142413Z
+DTSTART:20270612T120000Z
+DTEND:20270612T123000Z
+SUMMARY:YouTube 首播共讀《瑜伽師地論》卷四第十集・號叫
+ 到極燒熱
+DESCRIPTION:時間：6/12（六）晚上八點（台北時間）YouTube 
+ 首播\nYouTube：https://youtu.be/toaS9m1mHAI\n讀本：https://weiwen0
+ 925.github.io/yogacarabhumi-4/#chapter-1-3-3
+URL:https://youtu.be/toaS9m1mHAI
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:首播共讀：半小時後開始
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:yq-L-86-20270613@weiwen0925.github.io
+DTSTAMP:20261212T142413Z
+DTSTART:20270613T120000Z
+DTEND:20270613T122900Z
+SUMMARY:YouTube 首播共讀《瑜伽師地論》卷四第十一集・無
+ 間
+DESCRIPTION:時間：6/13（日）晚上八點（台北時間）YouTube 
+ 首播\nYouTube：https://youtu.be/W36W-YmTr60\n讀本：https://weiwen0
+ 925.github.io/yogacarabhumi-4/#chapter-1-3-4
+URL:https://youtu.be/W36W-YmTr60
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:首播共讀：半小時後開始
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:yq-L-87-20270616@weiwen0925.github.io
+DTSTAMP:20261212T142413Z
+DTSTART:20270616T120000Z
+DTEND:20270616T123200Z
+SUMMARY:YouTube 首播共讀《瑜伽師地論》卷四第十二集・近
+ 邊那落迦四園
+DESCRIPTION:時間：6/16（三）晚上八點（台北時間）YouTube 
+ 首播\nYouTube：https://youtu.be/odxTO3M9X-M\n讀本：https://weiwen0
+ 925.github.io/yogacarabhumi-4/#chapter-1-3-5
+URL:https://youtu.be/odxTO3M9X-M
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:首播共讀：半小時後開始
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:yq-L-88-20270618@weiwen0925.github.io
+DTSTAMP:20261212T142413Z
+DTSTART:20270618T120000Z
+DTEND:20270618T122700Z
+SUMMARY:YouTube 首播共讀《瑜伽師地論》卷四第十三集・寒
+ 那落迦與獨一
+DESCRIPTION:時間：6/18（五）晚上八點（台北時間）YouTube 
+ 首播\nYouTube：https://youtu.be/RyhilDmdUrQ\n讀本：https://weiwen0
+ 925.github.io/yogacarabhumi-4/#chapter-1-3-6
+URL:https://youtu.be/RyhilDmdUrQ
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:首播共讀：半小時後開始
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:yq-L-89-20270619@weiwen0925.github.io
+DTSTAMP:20261212T142413Z
+DTSTART:20270619T120000Z
+DTEND:20270619T122800Z
+SUMMARY:YouTube 首播共讀《瑜伽師地論》卷四第十四集・傍
+ 生與餓鬼
+DESCRIPTION:時間：6/19（六）晚上八點（台北時間）YouTube 
+ 首播\nYouTube：https://youtu.be/AuCJ9jJb18g\n讀本：https://weiwen0
+ 925.github.io/yogacarabhumi-4/#chapter-1-3-7
+URL:https://youtu.be/AuCJ9jJb18g
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:首播共讀：半小時後開始
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:yq-L-90-20270621@weiwen0925.github.io
+DTSTAMP:20261212T142413Z
+DTSTART:20270621T120000Z
+DTEND:20270621T122600Z
+SUMMARY:YouTube 首播共讀《瑜伽師地論》卷四第十五集・人
+ 趣的匱乏之苦
+DESCRIPTION:時間：6/21（一）晚上八點（台北時間）YouTube 
+ 首播\nYouTube：https://youtu.be/_2wnyi9zDzk\n讀本：https://weiwen0
+ 925.github.io/yogacarabhumi-4/#chapter-1-3-8
+URL:https://youtu.be/_2wnyi9zDzk
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:首播共讀：半小時後開始
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:yq-L-91-20270622@weiwen0925.github.io
+DTSTAMP:20261212T142413Z
+DTSTART:20270622T120000Z
+DTEND:20270622T123100Z
+SUMMARY:YouTube 首播共讀《瑜伽師地論》卷四第十六集・天
+ 趣三苦與非天
+DESCRIPTION:時間：6/22（二）晚上八點（台北時間）YouTube 
+ 首播\nYouTube：https://youtu.be/b8Da4KYGh5E\n讀本：https://weiwen0
+ 925.github.io/yogacarabhumi-4/#chapter-1-3-9
+URL:https://youtu.be/b8Da4KYGh5E
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:首播共讀：半小時後開始
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:yq-M-92-20270624@weiwen0925.github.io
+DTSTAMP:20261212T142413Z
+DTSTART:20270624T120000Z
+DTEND:20270624T122800Z
+SUMMARY:YouTube 首播共讀《瑜伽師地論》卷四第十七集・勝
+ 義樂與轉輪王
+DESCRIPTION:時間：6/24（四）晚上八點（台北時間）YouTube 
+ 首播\nYouTube：https://youtu.be/LYMSQIQ8PQw\n讀本：https://weiwen0
+ 925.github.io/yogacarabhumi-4/#chapter-1-4-1
+URL:https://youtu.be/LYMSQIQ8PQw
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:首播共讀：半小時後開始
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:yq-M-93-20270625@weiwen0925.github.io
+DTSTAMP:20261212T142413Z
+DTSTART:20270625T120000Z
+DTEND:20270625T122800Z
+SUMMARY:YouTube 首播共讀《瑜伽師地論》卷四第十八集・天
+ 的富樂與如意樹
+DESCRIPTION:時間：6/25（五）晚上八點（台北時間）YouTube 
+ 首播\nYouTube：https://youtu.be/3TiJcGz7Se8\n讀本：https://weiwen0
+ 925.github.io/yogacarabhumi-4/#chapter-1-4-2
+URL:https://youtu.be/3TiJcGz7Se8
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:首播共讀：半小時後開始
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:yq-M-94-20270627@weiwen0925.github.io
+DTSTAMP:20261212T142413Z
+DTSTART:20270627T120000Z
+DTEND:20270627T123200Z
+SUMMARY:YouTube 首播共讀《瑜伽師地論》卷四第十九集・拘
+ 盧洲帝釋宮與放逸
+DESCRIPTION:時間：6/27（日）晚上八點（台北時間）YouTube 
+ 首播\nYouTube：https://youtu.be/XTdhfmLXO-8\n讀本：https://weiwen0
+ 925.github.io/yogacarabhumi-4/#chapter-1-4-3
+URL:https://youtu.be/XTdhfmLXO-8
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:首播共讀：半小時後開始
+END:VALARM
+END:VEVENT
 END:VCALENDAR
