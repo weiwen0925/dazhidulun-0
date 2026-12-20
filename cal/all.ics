@@ -6277,6 +6277,40 @@ DESCRIPTION:首播共讀：半小時後開始
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:yq-10a-191-20271127@weiwen0925.github.io
+DTSTAMP:20261220T083233Z
+DTSTART:20271127T120000Z
+DTEND:20271127T122900Z
+SUMMARY:YouTube 首播共讀《瑜伽師地論》卷十第一集・三愛
+ 、四取與有
+DESCRIPTION:時間：11/27（六）晚上八點（台北時間）YouTube 
+ 首播\nYouTube：https://youtu.be/BnVDYtumihI\n讀本：https://weiwen0
+ 925.github.io/yogacarabhumi-10/#chapter-1-2-1
+URL:https://youtu.be/BnVDYtumihI
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:首播共讀：半小時後開始
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:yq-10a-192-20271128@weiwen0925.github.io
+DTSTAMP:20261220T083233Z
+DTSTART:20271128T120000Z
+DTEND:20271128T122700Z
+SUMMARY:YouTube 首播共讀《瑜伽師地論》卷十第二集・生支
+ 的十句
+DESCRIPTION:時間：11/28（日）晚上八點（台北時間）YouTube 
+ 首播\nYouTube：https://youtu.be/14pndMTSaEY\n讀本：https://weiwen0
+ 925.github.io/yogacarabhumi-10/#chapter-1-2-2
+URL:https://youtu.be/14pndMTSaEY
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:首播共讀：半小時後開始
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:dz-9-11-20271129@weiwen0925.github.io
 DTSTAMP:20261114T010320Z
 DTSTART:20271129T120000Z
@@ -6287,6 +6321,23 @@ DESCRIPTION:時間：11/29（一）晚上八點（台北時間）YouTube
  首播\nYouTube：https://youtu.be/E2ixfMCOu20\n讀本：https://weiwen0
  925.github.io/dazhidulun-9/#chapter-11
 URL:https://youtu.be/E2ixfMCOu20
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:首播共讀：半小時後開始
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:yq-10a-193-20271130@weiwen0925.github.io
+DTSTAMP:20261220T083233Z
+DTSTART:20271130T120000Z
+DTEND:20271130T122800Z
+SUMMARY:YouTube 首播共讀《瑜伽師地論》卷十第三集・老支
+ 的變壞
+DESCRIPTION:時間：11/30（二）晚上八點（台北時間）YouTube 
+ 首播\nYouTube：https://youtu.be/jdWMYPtOSrI\n讀本：https://weiwen0
+ 925.github.io/yogacarabhumi-10/#chapter-1-2-3
+URL:https://youtu.be/jdWMYPtOSrI
 BEGIN:VALARM
 TRIGGER:-PT30M
 ACTION:DISPLAY
@@ -6327,6 +6378,40 @@ DESCRIPTION:首播共讀：半小時後開始
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:yq-10a-194-20271203@weiwen0925.github.io
+DTSTAMP:20261220T083233Z
+DTSTART:20271203T120000Z
+DTEND:20271203T122700Z
+SUMMARY:YouTube 首播共讀《瑜伽師地論》卷十第四集・死支
+ 與死的過程
+DESCRIPTION:時間：12/3（五）晚上八點（台北時間）YouTube 
+ 首播\nYouTube：https://youtu.be/FguYhV4fvdE\n讀本：https://weiwen0
+ 925.github.io/yogacarabhumi-10/#chapter-1-2-4
+URL:https://youtu.be/FguYhV4fvdE
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:首播共讀：半小時後開始
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:yq-10b-195-20271204@weiwen0925.github.io
+DTSTAMP:20261220T083233Z
+DTSTART:20271204T120000Z
+DTEND:20271204T122900Z
+SUMMARY:YouTube 首播共讀《瑜伽師地論》卷十第五集・緣起
+ 次第：從愚到苦
+DESCRIPTION:時間：12/4（六）晚上八點（台北時間）YouTube 
+ 首播\nYouTube：https://youtu.be/qaKlBf4fR4c\n讀本：https://weiwen0
+ 925.github.io/yogacarabhumi-10/#chapter-1-3-1
+URL:https://youtu.be/qaKlBf4fR4c
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:首播共讀：半小時後開始
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:dz-9-13-20271205@weiwen0925.github.io
 DTSTAMP:20261114T010320Z
 DTSTART:20271205T120000Z
@@ -6337,6 +6422,40 @@ DESCRIPTION:時間：12/5（日）晚上八點（台北時間）YouTube
  首播\nYouTube：https://youtu.be/Mqxz0Zy-5dA\n讀本：https://weiwen0
  925.github.io/dazhidulun-9/#chapter-13
 URL:https://youtu.be/Mqxz0Zy-5dA
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:首播共讀：半小時後開始
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:yq-10b-196-20271206@weiwen0925.github.io
+DTSTAMP:20261220T083233Z
+DTSTART:20271206T120000Z
+DTEND:20271206T123000Z
+SUMMARY:YouTube 首播共讀《瑜伽師地論》卷十第六集・二緣
+ 與三種有情
+DESCRIPTION:時間：12/6（一）晚上八點（台北時間）YouTube 
+ 首播\nYouTube：https://youtu.be/mv4ImwPxP4A\n讀本：https://weiwen0
+ 925.github.io/yogacarabhumi-10/#chapter-1-3-2
+URL:https://youtu.be/mv4ImwPxP4A
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:首播共讀：半小時後開始
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:yq-10b-197-20271207@weiwen0925.github.io
+DTSTAMP:20261220T083233Z
+DTSTART:20271207T120000Z
+DTEND:20271207T123400Z
+SUMMARY:YouTube 首播共讀《瑜伽師地論》卷十第七集・逆觀
+ 老死與緣起釋詞
+DESCRIPTION:時間：12/7（二）晚上八點（台北時間）YouTube 
+ 首播\nYouTube：https://youtu.be/0KvFr8wYD78\n讀本：https://weiwen0
+ 925.github.io/yogacarabhumi-10/#chapter-1-3-3
+URL:https://youtu.be/0KvFr8wYD78
 BEGIN:VALARM
 TRIGGER:-PT30M
 ACTION:DISPLAY
@@ -6361,6 +6480,40 @@ DESCRIPTION:首播共讀：半小時後開始
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:yq-10b-198-20271209@weiwen0925.github.io
+DTSTAMP:20261220T083233Z
+DTSTART:20271209T120000Z
+DTEND:20271209T122600Z
+SUMMARY:YouTube 首播共讀《瑜伽師地論》卷十第八集・四緣
+ 與引因生因
+DESCRIPTION:時間：12/9（四）晚上八點（台北時間）YouTube 
+ 首播\nYouTube：https://youtu.be/TkzCXUIbK3E\n讀本：https://weiwen0
+ 925.github.io/yogacarabhumi-10/#chapter-1-3-5
+URL:https://youtu.be/TkzCXUIbK3E
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:首播共讀：半小時後開始
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:yq-10c-199-20271210@weiwen0925.github.io
+DTSTAMP:20261220T083233Z
+DTSTART:20271210T120000Z
+DTEND:20271210T123000Z
+SUMMARY:YouTube 首播共讀《瑜伽師地論》卷十第九集・不如
+ 理作意與無明
+DESCRIPTION:時間：12/10（五）晚上八點（台北時間）YouTube 
+ 首播\nYouTube：https://youtu.be/yGviLoUkWmw\n讀本：https://weiwen0
+ 925.github.io/yogacarabhumi-10/#chapter-1-4-1
+URL:https://youtu.be/yGviLoUkWmw
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:首播共讀：半小時後開始
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:dz-10-2-20271211@weiwen0925.github.io
 DTSTAMP:20261114T010320Z
 DTSTART:20271211T120000Z
@@ -6371,6 +6524,40 @@ DESCRIPTION:時間：12/11（六）晚上八點（台北時間）YouTube
  首播\nYouTube：https://youtu.be/lfdphHF2AfA\n讀本：https://weiwen0
  925.github.io/dazhidulun-10/#chapter-2
 URL:https://youtu.be/lfdphHF2AfA
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:首播共讀：半小時後開始
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:yq-10c-200-20271212@weiwen0925.github.io
+DTSTAMP:20261220T083233Z
+DTSTART:20271212T120000Z
+DTEND:20271212T122900Z
+SUMMARY:YouTube 首播共讀《瑜伽師地論》卷十第十集・諸支
+ 各舉一緣
+DESCRIPTION:時間：12/12（日）晚上八點（台北時間）YouTube 
+ 首播\nYouTube：https://youtu.be/ocIP8mp3ZPM\n讀本：https://weiwen0
+ 925.github.io/yogacarabhumi-10/#chapter-1-4-2
+URL:https://youtu.be/ocIP8mp3ZPM
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:首播共讀：半小時後開始
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:yq-10c-201-20271213@weiwen0925.github.io
+DTSTAMP:20261220T083233Z
+DTSTART:20271213T120000Z
+DTEND:20271213T122700Z
+SUMMARY:YouTube 首播共讀《瑜伽師地論》卷十第十一集・三
+ 道、因果與獨雜
+DESCRIPTION:時間：12/13（一）晚上八點（台北時間）YouTube 
+ 首播\nYouTube：https://youtu.be/DdudniLuDlM\n讀本：https://weiwen0
+ 925.github.io/yogacarabhumi-10/#chapter-1-4-3
+URL:https://youtu.be/DdudniLuDlM
 BEGIN:VALARM
 TRIGGER:-PT30M
 ACTION:DISPLAY
@@ -6395,6 +6582,40 @@ DESCRIPTION:首播共讀：半小時後開始
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:yq-10c-202-20271215@weiwen0925.github.io
+DTSTAMP:20261220T083233Z
+DTSTART:20271215T120000Z
+DTEND:20271215T122800Z
+SUMMARY:YouTube 首播共讀《瑜伽師地論》卷十第十二集・緣
+ 起與緣生、三種緣
+DESCRIPTION:時間：12/15（三）晚上八點（台北時間）YouTube 
+ 首播\nYouTube：https://youtu.be/Q8xw5gWKI6g\n讀本：https://weiwen0
+ 925.github.io/yogacarabhumi-10/#chapter-1-4-4
+URL:https://youtu.be/Q8xw5gWKI6g
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:首播共讀：半小時後開始
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:yq-10c-203-20271216@weiwen0925.github.io
+DTSTAMP:20261220T083233Z
+DTSTART:20271216T120000Z
+DTEND:20271216T123800Z
+SUMMARY:YouTube 首播共讀《瑜伽師地論》卷十第十三集・三
+ 種緣與此有彼有
+DESCRIPTION:時間：12/16（四）晚上八點（台北時間）YouTube 
+ 首播\nYouTube：https://youtu.be/WIH7KuvPHcQ\n讀本：https://weiwen0
+ 925.github.io/yogacarabhumi-10/#chapter-1-4-5
+URL:https://youtu.be/WIH7KuvPHcQ
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:首播共讀：半小時後開始
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:dz-10-4-20271217@weiwen0925.github.io
 DTSTAMP:20261114T010320Z
 DTSTART:20271217T120000Z
@@ -6405,6 +6626,40 @@ DESCRIPTION:時間：12/17（五）晚上八點（台北時間）YouTube
  首播\nYouTube：https://youtu.be/VvdsETtAyCg\n讀本：https://weiwen0
  925.github.io/dazhidulun-10/#chapter-4
 URL:https://youtu.be/VvdsETtAyCg
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:首播共讀：半小時後開始
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:yq-10c-204-20271218@weiwen0925.github.io
+DTSTAMP:20261220T083233Z
+DTSTART:20271218T120000Z
+DTEND:20271218T122900Z
+SUMMARY:YouTube 首播共讀《瑜伽師地論》卷十第十四集・四
+ 句分別
+DESCRIPTION:時間：12/18（六）晚上八點（台北時間）YouTube 
+ 首播\nYouTube：https://youtu.be/falG6JG5S6E\n讀本：https://weiwen0
+ 925.github.io/yogacarabhumi-10/#chapter-1-4-7
+URL:https://youtu.be/falG6JG5S6E
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:首播共讀：半小時後開始
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:yq-10c-205-20271219@weiwen0925.github.io
+DTSTAMP:20261220T083233Z
+DTSTART:20271219T120000Z
+DTEND:20271219T122900Z
+SUMMARY:YouTube 首播共讀《瑜伽師地論》卷十第十五集・障
+ 礙、染淨與滅
+DESCRIPTION:時間：12/19（日）晚上八點（台北時間）YouTube 
+ 首播\nYouTube：https://youtu.be/Gt2OfKFkoiE\n讀本：https://weiwen0
+ 925.github.io/yogacarabhumi-10/#chapter-1-4-8
+URL:https://youtu.be/Gt2OfKFkoiE
 BEGIN:VALARM
 TRIGGER:-PT30M
 ACTION:DISPLAY
@@ -6429,6 +6684,40 @@ DESCRIPTION:首播共讀：半小時後開始
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:yq-10c-206-20271221@weiwen0925.github.io
+DTSTAMP:20261220T083233Z
+DTSTART:20271221T120000Z
+DTEND:20271221T122600Z
+SUMMARY:YouTube 首播共讀《瑜伽師地論》卷十第十六集・八
+ 門、過患勝利與實有
+DESCRIPTION:時間：12/21（二）晚上八點（台北時間）YouTube 
+ 首播\nYouTube：https://youtu.be/TGQhUw0FVKQ\n讀本：https://weiwen0
+ 925.github.io/yogacarabhumi-10/#chapter-1-4-9
+URL:https://youtu.be/TGQhUw0FVKQ
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:首播共讀：半小時後開始
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:yq-10c-207-20271222@weiwen0925.github.io
+DTSTAMP:20261220T083233Z
+DTSTART:20271222T120000Z
+DTEND:20271222T123200Z
+SUMMARY:YouTube 首播共讀《瑜伽師地論》卷十第十七集・三
+ 苦、定中、離支與斷
+DESCRIPTION:時間：12/22（三）晚上八點（台北時間）YouTube 
+ 首播\nYouTube：https://youtu.be/Hpc5D6nLPIA\n讀本：https://weiwen0
+ 925.github.io/yogacarabhumi-10/#chapter-1-4-10
+URL:https://youtu.be/Hpc5D6nLPIA
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:首播共讀：半小時後開始
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:dz-10-6-20271223@weiwen0925.github.io
 DTSTAMP:20261114T010320Z
 DTSTART:20271223T120000Z
@@ -6446,6 +6735,40 @@ DESCRIPTION:首播共讀：半小時後開始
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:yq-10d-208-20271224@weiwen0925.github.io
+DTSTAMP:20261220T083233Z
+DTSTART:20271224T120000Z
+DTEND:20271224T122800Z
+SUMMARY:YouTube 首播共讀《瑜伽師地論》卷十第十八集・六
+ 種言說與十種甚深
+DESCRIPTION:時間：12/24（五）晚上八點（台北時間）YouTube 
+ 首播\nYouTube：https://youtu.be/NVd6w0nxvR8\n讀本：https://weiwen0
+ 925.github.io/yogacarabhumi-10/#chapter-1-5-1
+URL:https://youtu.be/NVd6w0nxvR8
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:首播共讀：半小時後開始
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:yq-10d-209-20271225@weiwen0925.github.io
+DTSTAMP:20261220T083233Z
+DTSTART:20271225T120000Z
+DTEND:20271225T122700Z
+SUMMARY:YouTube 首播共讀《瑜伽師地論》卷十第十九集・二
+ 智與法性法住
+DESCRIPTION:時間：12/25（六）晚上八點（台北時間）YouTube 
+ 首播\nYouTube：https://youtu.be/eGd2nA4XeGk\n讀本：https://weiwen0
+ 925.github.io/yogacarabhumi-10/#chapter-1-5-2
+URL:https://youtu.be/eGd2nA4XeGk
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:首播共讀：半小時後開始
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:dz-10-7-20271226@weiwen0925.github.io
 DTSTAMP:20261114T010320Z
 DTSTART:20271226T120000Z
@@ -6456,6 +6779,40 @@ DESCRIPTION:時間：12/26（日）晚上八點（台北時間）YouTube
  首播\nYouTube：https://youtu.be/aPTuByPSyIo\n讀本：https://weiwen0
  925.github.io/dazhidulun-10/#chapter-7
 URL:https://youtu.be/aPTuByPSyIo
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:首播共讀：半小時後開始
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:yq-10d-210-20271227@weiwen0925.github.io
+DTSTAMP:20261220T083233Z
+DTSTART:20271227T120000Z
+DTEND:20271227T122800Z
+SUMMARY:YouTube 首播共讀《瑜伽師地論》卷十第二十集・識
+ 與名色、苦芽苦樹
+DESCRIPTION:時間：12/27（一）晚上八點（台北時間）YouTube 
+ 首播\nYouTube：https://youtu.be/ccIY4tfuN7c\n讀本：https://weiwen0
+ 925.github.io/yogacarabhumi-10/#chapter-1-5-3
+URL:https://youtu.be/ccIY4tfuN7c
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:首播共讀：半小時後開始
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:yq-10d-211-20271228@weiwen0925.github.io
+DTSTAMP:20261220T083233Z
+DTSTART:20271228T120000Z
+DTEND:20271228T123600Z
+SUMMARY:YouTube 首播共讀《瑜伽師地論》卷十第二十一集・
+ 七十七智與六種現觀
+DESCRIPTION:時間：12/28（二）晚上八點（台北時間）YouTube 
+ 首播\nYouTube：https://youtu.be/aONhaxI1Tnw\n讀本：https://weiwen0
+ 925.github.io/yogacarabhumi-10/#chapter-1-5-4
+URL:https://youtu.be/aONhaxI1Tnw
 BEGIN:VALARM
 TRIGGER:-PT30M
 ACTION:DISPLAY
