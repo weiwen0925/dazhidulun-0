@@ -16916,6 +16916,23 @@ DESCRIPTION:首播共讀：半小時後開始
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:yq-29a-592-20290819@weiwen0925.github.io
+DTSTAMP:20261226T095746Z
+DTSTART:20290819T120000Z
+DTEND:20290819T123300Z
+SUMMARY:YouTube 首播共讀《瑜伽師地論》卷二十九第一集・
+ 看清楚了就動手：四正斷的第一步
+DESCRIPTION:時間：8/19（日）晚上八點（台北時間）YouTube 
+ 首播\nYouTube：https://youtu.be/fG_-8MnjIw0\n讀本：https://weiwen0
+ 925.github.io/yogacarabhumi-29/#chapter-1-2-1
+URL:https://youtu.be/fG_-8MnjIw0
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:首播共讀：半小時後開始
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:dz-22-8-20290820@weiwen0925.github.io
 DTSTAMP:20261114T010320Z
 DTSTART:20290820T120000Z
@@ -16926,6 +16943,40 @@ DESCRIPTION:時間：8/20（一）晚上八點（台北時間）YouTube
  首播\nYouTube：https://youtu.be/nJF50coHWBs\n讀本：https://weiwen0
  925.github.io/dazhidulun-22/#chapter-8
 URL:https://youtu.be/nJF50coHWBs
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:首播共讀：半小時後開始
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:yq-29a-593-20290821@weiwen0925.github.io
+DTSTAMP:20261226T095746Z
+DTSTART:20290821T120000Z
+DTEND:20290821T123600Z
+SUMMARY:YouTube 首播共讀《瑜伽師地論》卷二十九第二集・
+ 什麼時候要用最大的力氣
+DESCRIPTION:時間：8/21（二）晚上八點（台北時間）YouTube 
+ 首播\nYouTube：https://youtu.be/282W4MwjM0U\n讀本：https://weiwen0
+ 925.github.io/yogacarabhumi-29/#chapter-1-2-2
+URL:https://youtu.be/282W4MwjM0U
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:首播共讀：半小時後開始
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:yq-29a-594-20290822@weiwen0925.github.io
+DTSTAMP:20261226T095746Z
+DTSTART:20290822T120000Z
+DTEND:20290822T123300Z
+SUMMARY:YouTube 首播共讀《瑜伽師地論》卷二十九第三集・
+ 好的也要真的想要：留住、不忘、練到滿
+DESCRIPTION:時間：8/22（三）晚上八點（台北時間）YouTube 
+ 首播\nYouTube：https://youtu.be/kYIMij1NbhA\n讀本：https://weiwen0
+ 925.github.io/yogacarabhumi-29/#chapter-1-2-3
+URL:https://youtu.be/kYIMij1NbhA
 BEGIN:VALARM
 TRIGGER:-PT30M
 ACTION:DISPLAY
@@ -16950,6 +17001,40 @@ DESCRIPTION:首播共讀：半小時後開始
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:yq-29b-595-20290824@weiwen0925.github.io
+DTSTAMP:20261226T095746Z
+DTSTART:20290824T120000Z
+DTEND:20290824T123600Z
+SUMMARY:YouTube 首播共讀《瑜伽師地論》卷二十九第四集・
+ 沉了提一下，飄了收一下
+DESCRIPTION:時間：8/24（五）晚上八點（台北時間）YouTube 
+ 首播\nYouTube：https://youtu.be/wBaMIopSAyw\n讀本：https://weiwen0
+ 925.github.io/yogacarabhumi-29/#chapter-1-2-4
+URL:https://youtu.be/wBaMIopSAyw
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:首播共讀：半小時後開始
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:yq-29b-596-20290825@weiwen0925.github.io
+DTSTAMP:20261226T095746Z
+DTSTART:20290825T120000Z
+DTEND:20290825T123100Z
+SUMMARY:YouTube 首播共讀《瑜伽師地論》卷二十九第五集・
+ 該做的就只有這些：四正斷的重點
+DESCRIPTION:時間：8/25（六）晚上八點（台北時間）YouTube 
+ 首播\nYouTube：https://youtu.be/gN-3AVghPLw\n讀本：https://weiwen0
+ 925.github.io/yogacarabhumi-29/#chapter-1-2-5
+URL:https://youtu.be/gN-3AVghPLw
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:首播共讀：半小時後開始
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:dz-23-1-20290826@weiwen0925.github.io
 DTSTAMP:20261114T010320Z
 DTSTART:20290826T120000Z
@@ -16960,6 +17045,40 @@ DESCRIPTION:時間：8/26（日）晚上八點（台北時間）YouTube
  首播\nYouTube：https://youtu.be/h4YwaC4NRzg\n讀本：https://weiwen0
  925.github.io/dazhidulun-23/#chapter-1
 URL:https://youtu.be/h4YwaC4NRzg
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:首播共讀：半小時後開始
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:yq-29c-597-20290827@weiwen0925.github.io
+DTSTAMP:20261226T095746Z
+DTSTART:20290827T120000Z
+DTEND:20290827T123900Z
+SUMMARY:YouTube 首播共讀《瑜伽師地論》卷二十九第六集・
+ 平靜了，就是好了嗎：四種定
+DESCRIPTION:時間：8/27（一）晚上八點（台北時間）YouTube 
+ 首播\nYouTube：https://youtu.be/yQuDfczHmkE\n讀本：https://weiwen0
+ 925.github.io/yogacarabhumi-29/#chapter-1-2-6
+URL:https://youtu.be/yQuDfczHmkE
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:首播共讀：半小時後開始
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:yq-29c-598-20290828@weiwen0925.github.io
+DTSTAMP:20261226T095746Z
+DTSTART:20290828T120000Z
+DTEND:20290828T123900Z
+SUMMARY:YouTube 首播共讀《瑜伽師地論》卷二十九第七集・
+ 有一雙走得到的腳：八種斷行與神足
+DESCRIPTION:時間：8/28（二）晚上八點（台北時間）YouTube 
+ 首播\nYouTube：https://youtu.be/OZDfgSOuT9U\n讀本：https://weiwen0
+ 925.github.io/yogacarabhumi-29/#chapter-1-2-7
+URL:https://youtu.be/OZDfgSOuT9U
 BEGIN:VALARM
 TRIGGER:-PT30M
 ACTION:DISPLAY
@@ -16984,6 +17103,40 @@ DESCRIPTION:首播共讀：半小時後開始
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:yq-29d-599-20290830@weiwen0925.github.io
+DTSTAMP:20261226T095746Z
+DTSTART:20290830T120000Z
+DTEND:20290830T123700Z
+SUMMARY:YouTube 首播共讀《瑜伽師地論》卷二十九第八集・
+ 帶得動叫根，扳不倒叫力
+DESCRIPTION:時間：8/30（四）晚上八點（台北時間）YouTube 
+ 首播\nYouTube：https://youtu.be/fZcGVkKeVJM\n讀本：https://weiwen0
+ 925.github.io/yogacarabhumi-29/#chapter-1-3-1
+URL:https://youtu.be/fZcGVkKeVJM
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:首播共讀：半小時後開始
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:yq-29d-600-20290831@weiwen0925.github.io
+DTSTAMP:20261226T095746Z
+DTSTART:20290831T120000Z
+DTEND:20290831T123400Z
+SUMMARY:YouTube 首播共讀《瑜伽師地論》卷二十九第九集・
+ 還沒看到火，先看到煙：四種善根
+DESCRIPTION:時間：8/31（五）晚上八點（台北時間）YouTube 
+ 首播\nYouTube：https://youtu.be/ggPhbulckfM\n讀本：https://weiwen0
+ 925.github.io/yogacarabhumi-29/#chapter-1-3-2
+URL:https://youtu.be/ggPhbulckfM
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:首播共讀：半小時後開始
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:dz-23-3-20290901@weiwen0925.github.io
 DTSTAMP:20261114T010320Z
 DTSTART:20290901T120000Z
@@ -16994,6 +17147,40 @@ DESCRIPTION:時間：9/1（六）晚上八點（台北時間）YouTube
  首播\nYouTube：https://youtu.be/0rgMN8LyYSQ\n讀本：https://weiwen0
  925.github.io/dazhidulun-23/#chapter-3
 URL:https://youtu.be/0rgMN8LyYSQ
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:首播共讀：半小時後開始
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:yq-29e-601-20290902@weiwen0925.github.io
+DTSTAMP:20261226T095746Z
+DTSTART:20290902T120000Z
+DTEND:20290902T123100Z
+SUMMARY:YouTube 首播共讀《瑜伽師地論》卷二十九第十集・
+ 第一次看清楚：七樣東西一起撐著
+DESCRIPTION:時間：9/2（日）晚上八點（台北時間）YouTube 
+ 首播\nYouTube：https://youtu.be/wDbx0XxLFRA\n讀本：https://weiwen0
+ 925.github.io/yogacarabhumi-29/#chapter-1-3-3
+URL:https://youtu.be/wDbx0XxLFRA
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:首播共讀：半小時後開始
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:yq-29e-602-20290903@weiwen0925.github.io
+DTSTAMP:20261226T095746Z
+DTSTART:20290903T120000Z
+DTEND:20290903T123700Z
+SUMMARY:YouTube 首播共讀《瑜伽師地論》卷二十九第十一集
+ ・守戒最好的樣子：不是忍著，是不想做了
+DESCRIPTION:時間：9/3（一）晚上八點（台北時間）YouTube 
+ 首播\nYouTube：https://youtu.be/11q0DdPxkfE\n讀本：https://weiwen0
+ 925.github.io/yogacarabhumi-29/#chapter-1-3-4
+URL:https://youtu.be/11q0DdPxkfE
 BEGIN:VALARM
 TRIGGER:-PT30M
 ACTION:DISPLAY
@@ -17018,6 +17205,40 @@ DESCRIPTION:首播共讀：半小時後開始
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:yq-29e-603-20290905@weiwen0925.github.io
+DTSTAMP:20261226T095746Z
+DTSTART:20290905T120000Z
+DTEND:20290905T123300Z
+SUMMARY:YouTube 首播共讀《瑜伽師地論》卷二十九第十二集
+ ・看懂是一下子，改掉要很久
+DESCRIPTION:時間：9/5（三）晚上八點（台北時間）YouTube 
+ 首播\nYouTube：https://youtu.be/rmec_Yah7Tk\n讀本：https://weiwen0
+ 925.github.io/yogacarabhumi-29/#chapter-1-3-5
+URL:https://youtu.be/rmec_Yah7Tk
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:首播共讀：半小時後開始
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:yq-29f-604-20290906@weiwen0925.github.io
+DTSTAMP:20261226T095746Z
+DTSTART:20290906T120000Z
+DTEND:20290906T123600Z
+SUMMARY:YouTube 首播共讀《瑜伽師地論》卷二十九第十三集
+ ・果不是頭銜：看煩惱斷了多少
+DESCRIPTION:時間：9/6（四）晚上八點（台北時間）YouTube 
+ 首播\nYouTube：https://youtu.be/dIgudd2XEnQ\n讀本：https://weiwen0
+ 925.github.io/yogacarabhumi-29/#chapter-1-4-1
+URL:https://youtu.be/dIgudd2XEnQ
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:首播共讀：半小時後開始
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:dz-23-5-20290907@weiwen0925.github.io
 DTSTAMP:20261114T010320Z
 DTSTART:20290907T120000Z
@@ -17028,6 +17249,40 @@ DESCRIPTION:時間：9/7（五）晚上八點（台北時間）YouTube
  首播\nYouTube：https://youtu.be/Mae46OQeT48\n讀本：https://weiwen0
  925.github.io/dazhidulun-23/#chapter-5
 URL:https://youtu.be/Mae46OQeT48
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:首播共讀：半小時後開始
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:yq-29f-605-20290908@weiwen0925.github.io
+DTSTAMP:20261226T095746Z
+DTSTART:20290908T120000Z
+DTEND:20290908T123200Z
+SUMMARY:YouTube 首播共讀《瑜伽師地論》卷二十九第十四集
+ ・有人快有人慢：看起點，不必比
+DESCRIPTION:時間：9/8（六）晚上八點（台北時間）YouTube 
+ 首播\nYouTube：https://youtu.be/hozKqX_TO_c\n讀本：https://weiwen0
+ 925.github.io/yogacarabhumi-29/#chapter-1-4-2
+URL:https://youtu.be/hozKqX_TO_c
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:首播共讀：半小時後開始
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:yq-29f-606-20290909@weiwen0925.github.io
+DTSTAMP:20261226T095746Z
+DTSTART:20290909T120000Z
+DTEND:20290909T123600Z
+SUMMARY:YouTube 首播共讀《瑜伽師地論》卷二十九第十五集
+ ・走得快的人，路上石頭少
+DESCRIPTION:時間：9/9（日）晚上八點（台北時間）YouTube 
+ 首播\nYouTube：https://youtu.be/VCDYegQTAP8\n讀本：https://weiwen0
+ 925.github.io/yogacarabhumi-29/#chapter-1-4-3
+URL:https://youtu.be/VCDYegQTAP8
 BEGIN:VALARM
 TRIGGER:-PT30M
 ACTION:DISPLAY
@@ -17052,6 +17307,40 @@ DESCRIPTION:首播共讀：半小時後開始
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:yq-29f-607-20290911@weiwen0925.github.io
+DTSTAMP:20261226T095746Z
+DTSTART:20290911T120000Z
+DTEND:20290911T123400Z
+SUMMARY:YouTube 首播共讀《瑜伽師地論》卷二十九第十六集
+ ・羨慕別人，不如先存本錢
+DESCRIPTION:時間：9/11（二）晚上八點（台北時間）YouTube 
+ 首播\nYouTube：https://youtu.be/nNZGYxLIi7Y\n讀本：https://weiwen0
+ 925.github.io/yogacarabhumi-29/#chapter-1-4-4
+URL:https://youtu.be/nNZGYxLIi7Y
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:首播共讀：半小時後開始
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:yq-29g-608-20290912@weiwen0925.github.io
+DTSTAMP:20261226T095746Z
+DTSTART:20290912T120000Z
+DTEND:20290912T123700Z
+SUMMARY:YouTube 首播共讀《瑜伽師地論》卷二十九第十七集
+ ・心裡還有一點溫度：四種沙門
+DESCRIPTION:時間：9/12（三）晚上八點（台北時間）YouTube 
+ 首播\nYouTube：https://youtu.be/5_n3WlKNmGk\n讀本：https://weiwen0
+ 925.github.io/yogacarabhumi-29/#chapter-1-5-1
+URL:https://youtu.be/5_n3WlKNmGk
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:首播共讀：半小時後開始
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:dz-23-7-20290913@weiwen0925.github.io
 DTSTAMP:20261114T010320Z
 DTSTART:20290913T120000Z
@@ -17062,6 +17351,40 @@ DESCRIPTION:時間：9/13（四）晚上八點（台北時間）YouTube
  首播\nYouTube：https://youtu.be/1kbYdCa-QUA\n讀本：https://weiwen0
  925.github.io/dazhidulun-23/#chapter-7
 URL:https://youtu.be/1kbYdCa-QUA
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:首播共讀：半小時後開始
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:yq-29g-609-20290914@weiwen0925.github.io
+DTSTAMP:20261226T095746Z
+DTSTART:20290914T120000Z
+DTEND:20290914T123900Z
+SUMMARY:YouTube 首播共讀《瑜伽師地論》卷二十九第十八集
+ ・頭銜是別人給的，做到才是自己的
+DESCRIPTION:時間：9/14（五）晚上八點（台北時間）YouTube 
+ 首播\nYouTube：https://youtu.be/qnlBNxgJh3o\n讀本：https://weiwen0
+ 925.github.io/yogacarabhumi-29/#chapter-1-5-2
+URL:https://youtu.be/qnlBNxgJh3o
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:首播共讀：半小時後開始
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:yq-29g-610-20290915@weiwen0925.github.io
+DTSTAMP:20261226T095746Z
+DTSTART:20290915T120000Z
+DTEND:20290915T123500Z
+SUMMARY:YouTube 首播共讀《瑜伽師地論》卷二十九第十九集
+ ・卡住了就查四樣：底子、方法、不斷、時間
+DESCRIPTION:時間：9/15（六）晚上八點（台北時間）YouTube 
+ 首播\nYouTube：https://youtu.be/eQAZPthvjZY\n讀本：https://weiwen0
+ 925.github.io/yogacarabhumi-29/#chapter-1-5-3
+URL:https://youtu.be/eQAZPthvjZY
 BEGIN:VALARM
 TRIGGER:-PT30M
 ACTION:DISPLAY
@@ -17086,6 +17409,40 @@ DESCRIPTION:首播共讀：半小時後開始
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:yq-29h-611-20290917@weiwen0925.github.io
+DTSTAMP:20261226T095746Z
+DTSTART:20290917T120000Z
+DTEND:20290917T123400Z
+SUMMARY:YouTube 首播共讀《瑜伽師地論》卷二十九第二十集
+ ・魔不是鬼怪：四種魔，三種在自己身上
+DESCRIPTION:時間：9/17（一）晚上八點（台北時間）YouTube 
+ 首播\nYouTube：https://youtu.be/qdCudiWiexE\n讀本：https://weiwen0
+ 925.github.io/yogacarabhumi-29/#chapter-1-5-4
+URL:https://youtu.be/qdCudiWiexE
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:首播共讀：半小時後開始
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:yq-29h-612-20290918@weiwen0925.github.io
+DTSTAMP:20261226T095746Z
+DTSTART:20290918T120000Z
+DTEND:20290918T123700Z
+SUMMARY:YouTube 首播共讀《瑜伽師地論》卷二十九第二十一
+ 集・魔事很日常：算了、再一口、再睡一下
+DESCRIPTION:時間：9/18（二）晚上八點（台北時間）YouTube 
+ 首播\nYouTube：https://youtu.be/RZ7VYsg0AnI\n讀本：https://weiwen0
+ 925.github.io/yogacarabhumi-29/#chapter-1-5-5
+URL:https://youtu.be/RZ7VYsg0AnI
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:首播共讀：半小時後開始
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:dz-23-9-20290919@weiwen0925.github.io
 DTSTAMP:20261114T010320Z
 DTSTART:20290919T120000Z
@@ -17096,6 +17453,23 @@ DESCRIPTION:時間：9/19（三）晚上八點（台北時間）YouTube
  首播\nYouTube：https://youtu.be/e0eBv26qg9g\n讀本：https://weiwen0
  925.github.io/dazhidulun-23/#chapter-9
 URL:https://youtu.be/e0eBv26qg9g
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:首播共讀：半小時後開始
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:yq-29h-613-20290920@weiwen0925.github.io
+DTSTAMP:20261226T095746Z
+DTSTART:20290920T120000Z
+DTEND:20290920T123100Z
+SUMMARY:YouTube 首播共讀《瑜伽師地論》卷二十九第二十二
+ 集・這麼認真，為什麼沒有結果
+DESCRIPTION:時間：9/20（四）晚上八點（台北時間）YouTube 
+ 首播\nYouTube：https://youtu.be/ixVUVh5G58Y\n讀本：https://weiwen0
+ 925.github.io/yogacarabhumi-29/#chapter-1-5-6
+URL:https://youtu.be/ixVUVh5G58Y
 BEGIN:VALARM
 TRIGGER:-PT30M
 ACTION:DISPLAY
